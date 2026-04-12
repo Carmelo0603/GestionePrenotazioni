@@ -1,6 +1,6 @@
 package it.epicode.gestioneprenotazioni.repositories;
 
-import com.carmelo.gestioneprenotazioni.entities.Edificio;
+import it.epicode.gestioneprenotazioni.entities.Edificio;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
